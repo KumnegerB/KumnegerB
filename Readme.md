@@ -139,10 +139,6 @@
 ## 📈 Activity & Telemetry
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kumnegerb/kumnegerb/output/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph" />
-</p>
-
-<p align="center">
   <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kumnegerb&theme=tokyonight" alt="Profile Details" />
 </p>
 
