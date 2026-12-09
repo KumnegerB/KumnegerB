@@ -139,11 +139,6 @@
 ## 📈 Activity & Telemetry
 
 <p align="center">
-  <img height="28" src="https://img.shields.io/github/followers/kumnegerb?style=for-the-badge&color=002b5b&labelColor=000814&logo=github&logoColor=00eaff" alt="Followers" />&nbsp;
-  <img height="28" src="https://img.shields.io/github/stars/kumnegerb?style=for-the-badge&color=002b5b&labelColor=000814&logo=github&logoColor=00eaff" alt="Total Stars" />
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/kumnegerb/kumnegerb/output/profile-night-rainbow.svg" width="100%" alt="3D Contribution Graph" />
 </p>
 
