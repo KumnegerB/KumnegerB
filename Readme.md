@@ -7,18 +7,18 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=00EAFF&center=true&vCenter=true&width=540&lines=Software+Engineering+Graduate;Frontend+Engineer+(React+%26+Next.js);UI+Craft+%C2%B7+JavaScript+%C2%B7+Tailwind+CSS" width="540" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=00EAFF&center=true&vCenter=true&width=540&lines=Software+Engineering+Graduate;Frontend+Engineer+(React+%26+Next.js);Creative+Developer" width="540" alt="Typing SVG" />
 </p>
 
 ---
 
-## 👋 Who Am I
+## Who Am I
 
 <table>
   <tr>
     <td width="56%" valign="top">
       <p>
-        I’m a <b>Software Engineering graduate</b> focused primarily on <b>frontend engineering</b>—crafting clean, responsive, and interactive interfaces with <b>React, Next.js, JavaScript, CSS, and Tailwind CSS</b>.
+        I’m a <b>Software Engineering graduate</b> focused primarily on <b>frontend engineering</b>—crafting clean, responsive, and interactive interfaces with <b>React, Next.js, and Tailwind CSS</b>.
       </p>
       <p>
         While my main strength is on the client side, I also work with core backend concepts—like <b>Node.js, Express, REST APIs, and databases</b>—to connect UI and server seamlessly.
@@ -30,23 +30,23 @@
     <td width="44%" valign="top">
       <table>
         <tr>
-          <td><b>🎓 Background</b></td>
+          <td><b>Background</b></td>
           <td>Software Engineering</td>
         </tr>
         <tr>
-          <td><b>🎨 Primary Focus</b></td>
+          <td><b>Primary Focus</b></td>
           <td>Frontend (React & Next.js)</td>
         </tr>
         <tr>
-          <td><b>✨ Core Stack</b></td>
+          <td><b>Core Stack</b></td>
           <td>JS / TS · CSS · Tailwind</td>
         </tr>
         <tr>
-          <td><b>🧩 Backend Basics</b></td>
+          <td><b>Backend Basics</b></td>
           <td>Node.js · Express · Databases</td>
         </tr>
         <tr>
-          <td><b>🔭 Exploring</b></td>
+          <td><b>Exploring</b></td>
           <td>Backend Architecture & DSA</td>
         </tr>
       </table>
@@ -56,7 +56,7 @@
 
 ---
 
-## 🧱 Tech Stack — Architecture View
+## Tech Stack — Architecture View
 
 <table>
   <tr>
@@ -115,7 +115,7 @@
 
 ---
 
-## ⚡ How I Approach Engineering
+## How I Approach Engineering
 
 <table>
   <tr>
@@ -136,41 +136,53 @@
 
 ---
 
-## 📈 Activity & Telemetry
+## GitHub Stats
 
 <p align="center">
-  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kumnegerb&theme=tokyonight" alt="Profile Details" />
-</p>
-
-<p align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kumnegerb&theme=tokyonight" alt="Most Commit Language" />&nbsp;
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kumnegerb&theme=tokyonight" alt="Repos per Language" />
+  <img src="https://raw.githubusercontent.com/kumnegerb/kumnegerb/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
 </p>
 
 <p align="center">
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=kumnegerb&background=000814&border=002b5b&ring=00eaff&fire=00eaff&currStreakLabel=00eaff&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/kumnegerb/kumnegerb/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
-</p>
+<details>
+  <summary><b>Profile Overview & Yearly Contributions</b></summary>
+  <br/>
+
+  <p align="center">
+    <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kumnegerb&theme=tokyonight" alt="Profile Details" />
+  </p>
+
+</details>
+
+<details>
+  <summary><b>Top Languages (Commits & Repos)</b></summary>
+  <br/>
+
+  <p align="center">
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kumnegerb&theme=tokyonight" alt="Most Commit Language" />&nbsp;
+    <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kumnegerb&theme=tokyonight" alt="Repos per Language" />
+  </p>
+
+</details>
 
 ---
 
-## 🚀 Current Learning Roadmap
+## Current Learning Roadmap
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>🏗️ Backend Architecture</h4>
+      <h4>Backend Architecture</h4>
       <p>Expanding beyond frontend fundamentals into service boundaries, API design, and server-side patterns with Node & Express.</p>
     </td>
     <td width="33%" valign="top">
-      <h4>🌐 Distributed Systems</h4>
+      <h4>Distributed Systems</h4>
       <p>Understanding replication, caching, fault tolerance, and how modern web apps scale behind the scenes.</p>
     </td>
     <td width="33%" valign="top">
-      <h4>🧠 DSA & Core CS</h4>
+      <h4>DSA & Core CS</h4>
       <p>Sharpening algorithmic thinking, complexity analysis, and problem-solving fundamentals.</p>
     </td>
   </tr>
@@ -182,12 +194,11 @@
 
 ---
 
-## 🌐 Let’s Connect
+## Let’s Connect
 
 <p align="center">
   <a href="https://kumneger.me"><img src="https://img.shields.io/badge/Portfolio-000814?style=for-the-badge&logo=vercel&logoColor=00eaff" height="28" alt="Portfolio" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/kumneger-bekele-1b3773394/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://instagram.com/kumneger_b"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="28" alt="Instagram" /></a>&nbsp;
   <a href="https://t.me/kba31"><img src="https://img.shields.io/badge/Telegram-229ED9?style=for-the-badge&logo=telegram&logoColor=white" height="28" alt="Telegram" /></a>&nbsp;
   <img src="https://komarev.com/ghpvc/?username=kumnegerb&color=002b5b&style=for-the-badge&labelColor=000814&label=VIEWS" height="28" alt="Profile Views" />
 </p>
